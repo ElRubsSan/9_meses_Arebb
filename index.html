@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>9 Meses ❤️ | Invitación Especial</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Fondo sutil de corazones flotantes -->
+    <div id="hearts-container"></div>
+
+    <!-- Sección 1: Pregunta Interactiva -->
+    <section id="step-1" class="card active">
+        <div class="badge">17 de Diciembre</div>
+        <h1>¡Felices 9 meses, mi vida!</h1>
+        <p class="subtitle">Aunque te vea hasta el viernes, no quería dejar pasar mañana sin preguntarte algo...</p>
+        <h2>¿Aceptas una cita conmigo este viernes?</h2>
+        
+        <div class="buttons-container">
+            <button id="btn-yes" class="btn btn-primary">¡Sí, acepto! ❤️</button>
+            <button id="btn-no" class="btn btn-secondary">No puedo</button>
+        </div>
+    </section>
+
+    <!-- Sección 2: La Invitación (Pase Oficial) -->
+    <section id="step-2" class="card hidden">
+        <div class="ticket">
+            <div class="ticket-header">
+                <span class="ticket-tag">PASE OFICIAL • 9 MESES</span>
+                <h2>Cena Romántica</h2>
+            </div>
+            <div class="ticket-body">
+                <div class="info-row">
+                    <span class="label">Lugar:</span>
+                    <span class="value">El Galpón Querétaro (Pizzería & Cocina Argentina)</span>
+                </div>
+                <div class="info-row">
+                    <span class="label">Fecha:</span>
+                    <span class="value">Viernes, 18 de diciembre de 2026</span>
+                </div>
+                <div class="info-row">
+                    <span class="label">Dress Code:</span>
+                    <span class="value">Lo que te haga sentir más hermosa ✨</span>
+                </div>
+            </div>
+            <div class="ticket-footer">
+                <p>Válido por una noche inolvidable, buena comida y muchos abrazos.</p>
+            </div>
+        </div>
+
+        <button id="btn-recap" class="btn btn-primary mt-4">Ver nuestro recap de 9 meses 📸</button>
+    </section>
+
+    <!-- Sección 3: Recap de Fotos y Videos -->
+    <section id="step-3" class="card hidden">
+        <h2>9 meses contigo ❤️</h2>
+        <p class="subtitle">Un pequeño resumen de mis momentos favoritos a tu lado.</p>
+
+        <div class="carousel-container">
+            <div class="carousel-slide" id="carousel-slide">
+                <!-- Reemplaza los src con tus archivos dentro de la carpeta /media/ -->
+                <div class="slide active">
+                    <img src="media/foto1.jpg" alt="Momento 1">
+                    <p class="caption">Donde empezó todo ✨</p>
+                </div>
+                <div class="slide">
+                    <img src="media/foto2.jpg" alt="Momento 2">
+                    <p class="caption">Tus sonrisas que me encantan</p>
+                </div>
+                <div class="slide">
+                    <img src="media/foto3.jpg" alt="Momento 3">
+                    <p class="caption">Conciertos que curan el alma</p>
+                </div>
+                <div class="slide">
+                    <img src="media/foto4.jpg" alt="Momento 4">
+                    <p class="caption">Funciones de cine que nos unen</p>
+                </div>
+                <div class="slide">
+                    <img src="media/foto5.jpg" alt="Momento 5">
+                    <p class="caption">Abrazos que duran toda la vida</p>
+                </div>
+                <div class="slide">
+                    <img src="media/foto6.jpg" alt="Momento 6">
+                    <p class="caption">Comidas que nos hacen disfrutar</p>
+                </div>
+                <div class="slide">
+                    <img src="media/foto7.jpg" alt="Momento 7">
+                    <p class="caption">Viajes para vivir</p>
+                </div>
+                <div class="slide">
+                    <img src="media/foto8.jpg" alt="Momento 8">
+                    <p class="caption">Todo en fotos que nos hacen recordar</p>
+                </div>
+                <div class="slide">
+                    <img src="media/foto9.jpg" alt="Momento 9">
+                    <p class="caption">...lo bonito que es vivir a tu lado</p>
+                </div>
+                <div class="slide">
+                    <!-- Ejemplo si quieres poner un video -->
+                    <video src="media/video1.mp4" controls playsinline></video>
+                    <p class="caption">Nuestro mejor recuerdo en video</p>
+                </div>
+                <div class="slide">
+                    <img src="media/foto3.jpg" alt="Momento 3">
+                    <p class="caption">Por muchos meses más juntos</p>
+                </div>
+            </div>
+
+            <button class="carousel-btn prev" id="prev-btn">❮</button>
+            <button class="carousel-btn next" id="next-btn">❯</button>
+        </div>
+
+        <div class="indicators" id="indicators"></div>
+
+        <div class="final-message">
+            <h3>Te amo muchísimo.</h3>
+            <p>Nos vemos el viernes para celebrar como te mereces. ❤️</p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
